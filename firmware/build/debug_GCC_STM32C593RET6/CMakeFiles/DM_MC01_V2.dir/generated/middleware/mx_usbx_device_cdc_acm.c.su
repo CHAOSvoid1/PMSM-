@@ -1,0 +1,3 @@
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/middleware/mx_usbx_device_cdc_acm.c:32:6:usbd_cdc_acm_activate	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/middleware/mx_usbx_device_cdc_acm.c:45:6:usbd_cdc_acm_deactivate	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/middleware/mx_usbx_device_cdc_acm.c:58:6:usbd_cdc_acm_ParameterChange	16	static

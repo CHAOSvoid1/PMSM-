@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/arch/cmsis/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/middleware/usbx/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_dfp/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_drivers/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/utilities/syscalls/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/hal/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/middleware/cmake_install.cmake",
+		"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/utilities/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

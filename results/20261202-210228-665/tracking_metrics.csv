@@ -1,0 +1,3 @@
+controller,measured,tracking_rmse_deg,peak_tracking_error_deg,command_rms_Nm,command_variation_Nm_s,model_rmse_deg,model_speed_rmse_rad_s,model_command_rmse_Nm
+PID,0,5.41196127547632,8.84617395641014,1.50012215906242,2.17240537240537,NaN,NaN,NaN
+SMC,0,3.22827524721421,9.95270398778561,1.51130649489424,1.63321123321123,NaN,NaN,NaN

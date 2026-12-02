@@ -1,0 +1,357 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "STMicroelectronics_CMSIS_6_3_0::@2526a0ecc8c9b81cc18c",
+					"jsonFile" : "target-STMicroelectronics_CMSIS_6_3_0-debug_GCC_STM32C593RET6-a4f5d521160c9a99830c.json",
+					"name" : "STMicroelectronics_CMSIS_6_3_0",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "STMicroelectronics_stm32c5xx_dfp_2_1_0::@30629a29855fa61b4c6a",
+					"jsonFile" : "target-STMicroelectronics_stm32c5xx_dfp_2_1_0-debug_GCC_STM32C593RET6-a8f8c4895b648986264b.json",
+					"name" : "STMicroelectronics_stm32c5xx_dfp_2_1_0",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "STMicroelectronics_stm32c5xx_hal_drivers_2_1_0::@7bca7ae2963d0ee0ce7e",
+					"jsonFile" : "target-STMicroelectronics_stm32c5xx_hal_drivers_2_1_0-debug_GCC_STM32C593RET6-8adf03fe25b0c2dbdd32.json",
+					"name" : "STMicroelectronics_stm32c5xx_hal_drivers_2_1_0",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "STMicroelectronics_syscalls_2_0_0::@26947dc6adce9a364841",
+					"jsonFile" : "target-STMicroelectronics_syscalls_2_0_0-debug_GCC_STM32C593RET6-2eca52a7797643693d04.json",
+					"name" : "STMicroelectronics_syscalls_2_0_0",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "STMicroelectronics_usbx_2_1_0::@b50094f342878054612a",
+					"jsonFile" : "target-STMicroelectronics_usbx_2_1_0-debug_GCC_STM32C593RET6-54f78f0412a65b4fd196.json",
+					"name" : "STMicroelectronics_usbx_2_1_0",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "generated_STMicroelectronics_stm32c5xx_hal_drivers_0_0_1::@7aadf589f92185dd1daf",
+					"jsonFile" : "target-generated_STMicroelectronics_stm32c5xx_hal_drivers_0_0_1-debug_GCC_STM32C593RET6-bfdab0dc13123dd1ce51.json",
+					"name" : "generated_STMicroelectronics_stm32c5xx_hal_drivers_0_0_1",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "generated_STMicroelectronics_syscalls_2_0_0::@ee67d3c91d85aa09ffbc",
+					"jsonFile" : "target-generated_STMicroelectronics_syscalls_2_0_0-debug_GCC_STM32C593RET6-2fb9dceb3db2f1a7c880.json",
+					"name" : "generated_STMicroelectronics_syscalls_2_0_0",
+					"projectIndex" : 8
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "generated_STMicroelectronics_usbx_0_0_1::@9331a3aa020d34f1d43d",
+					"jsonFile" : "target-generated_STMicroelectronics_usbx_0_0_1-debug_GCC_STM32C593RET6-71443b5f65d70930ec9c.json",
+					"name" : "generated_STMicroelectronics_usbx_0_0_1",
+					"projectIndex" : 7
+				}
+			],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					],
+					"jsonFile" : "directory-.-debug_GCC_STM32C593RET6-b5805d5c08fd3d92def4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "arch/cmsis",
+					"jsonFile" : "directory-arch.cmsis-debug_GCC_STM32C593RET6-d6ae727a57457d42f811.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "arch/cmsis"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"build" : "middleware/usbx",
+					"jsonFile" : "directory-middleware.usbx-debug_GCC_STM32C593RET6-96ff2f6a23fa6c8737fd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "middleware/usbx"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						1
+					],
+					"build" : "stm32c5xx_dfp",
+					"jsonFile" : "directory-stm32c5xx_dfp-debug_GCC_STM32C593RET6-9d48b2600b25df791d31.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "stm32c5xx_dfp"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						2
+					],
+					"build" : "stm32c5xx_drivers",
+					"jsonFile" : "directory-stm32c5xx_drivers-debug_GCC_STM32C593RET6-bbafebdf993f8ccafbd1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "stm32c5xx_drivers"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						3
+					],
+					"build" : "utilities/syscalls",
+					"jsonFile" : "directory-utilities.syscalls-debug_GCC_STM32C593RET6-bd8e79efe83781da7603.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "utilities/syscalls"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						5
+					],
+					"build" : "generated/hal",
+					"jsonFile" : "directory-generated.hal-debug_GCC_STM32C593RET6-2f4113ca0276a5b6a27c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 6,
+					"source" : "generated/hal"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						7
+					],
+					"build" : "generated/middleware",
+					"jsonFile" : "directory-generated.middleware-debug_GCC_STM32C593RET6-1f352980e489b61987ae.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 7,
+					"source" : "generated/middleware"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						6
+					],
+					"build" : "generated/utilities",
+					"jsonFile" : "directory-generated.utilities-debug_GCC_STM32C593RET6-2e439501e50c70908d75.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.30"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 8,
+					"source" : "generated/utilities"
+				}
+			],
+			"name" : "debug_GCC_STM32C593RET6",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DM_MC01_V2",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "STMicroelectronics_CMSIS_6_3_0",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						4
+					],
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "STMicroelectronics_usbx_2_1_0",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "STMicroelectronics_stm32c5xx_dfp_2_1_0",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "STMicroelectronics_stm32c5xx_hal_drivers_2_1_0",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						3
+					],
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "STMicroelectronics_syscalls_2_0_0",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						5
+					],
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "generated_STMicroelectronics_stm32c5xx_hal_drivers_0_0_1",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						7
+					],
+					"directoryIndexes" : 
+					[
+						7
+					],
+					"name" : "generated_STMicroelectronics_usbx_0_0_1",
+					"parentIndex" : 0
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						6
+					],
+					"directoryIndexes" : 
+					[
+						8
+					],
+					"name" : "generated_STMicroelectronics_syscalls_2_0_0",
+					"parentIndex" : 0
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "DM_MC01_V2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DM_MC01_V2-debug_GCC_STM32C593RET6-9610c62610332172fdda.json",
+					"name" : "DM_MC01_V2",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6",
+		"source" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	}
+}

@@ -1,0 +1,4 @@
+"D:\ENG\C-CPP\CLion 2026.3\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=debug_GCC_STM32C593RET6 --preset debug_GCC_STM32C593RET6 -S E:\湘大\电机学\PMSM复合滑模高动态位置伺服_完成版\firmware -B E:\湘大\电机学\PMSM复合滑模高动态位置伺服_完成版\firmware\build\debug_GCC_STM32C593RET6
+-- Configuring done (0.1s)
+-- Generating done (0.5s)
+-- Build files have been written to: E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/build/debug_GCC_STM32C593RET6

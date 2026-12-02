@@ -1,0 +1,9 @@
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:123:6:usb_device_descriptor_register_class	32	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:218:6:usb_device_add_string_descriptor	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:251:6:usb_device_descriptor_get_framework	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:349:13:usb_device_framework_builder	48	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:576:13:usb_device_string_framework_builder	56	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:689:13:usb_device_language_id_framework_builder	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:708:6:usb_device_framework_set_interface	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:728:6:usb_device_framework_set_endpoint	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_descriptors/ux_stm32_device_descriptors.c:1406:13:usb_device_cdc_acm_framework_builder	88	static

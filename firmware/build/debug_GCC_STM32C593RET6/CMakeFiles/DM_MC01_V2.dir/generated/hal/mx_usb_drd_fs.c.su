@@ -1,0 +1,9 @@
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:2330:22:LL_APB2_GRP1_EnableClock	48	static,ignoring_inline_asm
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:2175:22:HAL_RCC_USB_EnableClock	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:HAL_DMA_LinearAddr_GetNodeInfo	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:HAL_DMA_SetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:HAL_DMA_GetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_usb_drd_fs.c:33:19:mx_usb_drd_fs_device_init	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_usb_drd_fs.c:75:6:mx_usb_drd_fs_device_deinit	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_usb_drd_fs.c:85:19:mx_usb_drd_fs_device_gethandle	4	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_usb_drd_fs.c:93:6:USB_DRD_FS_IRQHandler	8	static

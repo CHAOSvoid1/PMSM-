@@ -1,0 +1,13 @@
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:508:22:LL_AHB1_GRP1_EnableClock	48	static,ignoring_inline_asm
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/ll/stm32c5xx_ll_bus.h:878:22:LL_AHB2_GRP1_EnableClock	48	static,ignoring_inline_asm
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:1154:22:HAL_RCC_LPDMA2_EnableClock	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:1371:22:HAL_RCC_GPIOC_EnableClock	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_rcc.h:1422:22:HAL_RCC_ADC12_EnableClock	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:HAL_DMA_LinearAddr_GetNodeInfo	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:HAL_DMA_SetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:HAL_DMA_GetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_adc2.c:32:19:mx_adc2_init	72	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_adc2.c:128:6:mx_adc2_deinit	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_adc2.c:145:19:mx_adc2_gethandle	4	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_adc2.c:153:6:ADC2_IRQHandler	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/generated/hal/mx_adc2.c:161:6:LPDMA2_CH2_IRQHandler	8	static
