@@ -1,14 +1,20 @@
 /**
  * @file drv_can.cpp
- * @brief FDCAN 配置、收发和 HAL 中断回调。
+ * @brief FDCAN 配置、收发和 HAL 中断回调实现。
+ * @details 位时序按 HAL 寄存器结构直接填写；接收用软件环形队列解耦中断与主循环。
  */
 
 #include "drv_can.h"
 
 #include "mx_fdcan2.h"
 
-Class_CAN CAN;
+Class_CAN CAN;  ///< 全局 CAN 驱动实例
 
+/**
+ * @brief 根据端口取得对应的 HAL 句柄。
+ * @param port 端口号
+ * @return HAL 句柄；端口非法时返回 NULL
+ */
 hal_fdcan_handle_t *Class_CAN::Get_Handle(bsp_canfd_port_t port)
 {
     if (port == BSP_CANFD_PORT_1)
@@ -22,6 +28,12 @@ hal_fdcan_handle_t *Class_CAN::Get_Handle(bsp_canfd_port_t port)
     return NULL;
 }
 
+/**
+ * @brief 将载荷字节数转换为 DLC 编码。
+ * @param length 字节数：0~8，或 CAN FD 的 12/16/20/24/32/48/64
+ * @param[out] dlc 输出的 DLC 编码
+ * @return true 转换成功；false 长度非法
+ */
 bool Class_CAN::Length_To_DLC(uint32_t length, hal_fdcan_data_length_code_t *dlc)
 {
     if (length <= 8U)
@@ -59,6 +71,11 @@ bool Class_CAN::Length_To_DLC(uint32_t length, hal_fdcan_data_length_code_t *dlc
     return true;
 }
 
+/**
+ * @brief 将 DLC 编码还原为实际字节数。
+ * @param dlc DLC 编码
+ * @return 对应的数据字节数
+ */
 uint32_t Class_CAN::DLC_To_Length(hal_fdcan_data_length_code_t dlc)
 {
     static const uint8_t lengths[16] =
@@ -69,6 +86,12 @@ uint32_t Class_CAN::DLC_To_Length(hal_fdcan_data_length_code_t dlc)
     return lengths[(uint32_t)dlc & 0x0FU];
 }
 
+/**
+ * @brief 从硬件 RX FIFO0 读取一条消息并解析帧头。
+ * @param handle HAL 句柄
+ * @param[out] message 解析结果（ID、长度、FD 标志、BRS、载荷）
+ * @return true 读取成功；false FIFO 为空
+ */
 bool Class_CAN::Read_Hardware_FIFO(hal_fdcan_handle_t *handle, bsp_canfd_message_t *message)
 {
     hal_fdcan_rx_header_t rx_header;
@@ -116,6 +139,14 @@ void Class_CAN::Queue_From_ISR(bsp_canfd_port_t port, hal_fdcan_handle_t *handle
     }
 }
 
+/**
+ * @brief 配置端口的位时序、帧格式与工作模式，并清空接收队列。
+ * @param port 端口号
+ * @param preset 速率预设
+ * @param mode 正常或内部回环
+ * @return true 配置成功；false 端口忙或参数非法
+ * @note 经典 1M 关闭 Tx 延迟补偿；FD 预设开启补偿并设置相应偏移。
+ */
 bool Class_CAN::Configure(bsp_canfd_port_t port, bsp_canfd_preset_t preset, bsp_canfd_mode_t mode)
 {
     hal_fdcan_handle_t *handle = Get_Handle(port);
@@ -125,7 +156,7 @@ bool Class_CAN::Configure(bsp_canfd_port_t port, bsp_canfd_preset_t preset, bsp_
     hal_fdcan_mode_t hal_mode;
 
     if ((handle == NULL) || (HAL_FDCAN_GetState(handle) != HAL_FDCAN_STATE_IDLE) ||
-        (preset > BSP_CANFD_PRESET_FD_8M) || (mode > BSP_CANFD_MODE_INTERNAL_LOOPBACK))
+        (preset > BSP_CANFD_PRESET_FD_8Mbps) || (mode > BSP_CANFD_MODE_INTERNAL_LOOPBACK))
     {
         return false;
     }
@@ -135,7 +166,7 @@ bool Class_CAN::Configure(bsp_canfd_port_t port, bsp_canfd_preset_t preset, bsp_
     nominal_timing.nominal_time_seg2 = 20U;
     nominal_timing.nominal_jump_width = 20U;
 
-    if (preset == BSP_CANFD_PRESET_FD_8M)
+    if (preset == BSP_CANFD_PRESET_FD_8Mbps)
     {
         data_timing.data_prescaler = 1U;
         data_timing.data_time_seg1 = 15U;
@@ -163,7 +194,7 @@ bool Class_CAN::Configure(bsp_canfd_port_t port, bsp_canfd_preset_t preset, bsp_
         return false;
     }
 
-    if (preset == BSP_CANFD_PRESET_CLASSIC_1M)
+    if (preset == BSP_CANFD_PRESET_CLASSIC_1Mbps)
     {
         if ((HAL_FDCAN_SetFrameFormat(handle, HAL_FDCAN_FRAME_FORMAT_CLASSIC_CAN) != HAL_OK) ||
             (HAL_FDCAN_DisableTxDelayCompensation(handle) != HAL_OK))
@@ -186,6 +217,10 @@ bool Class_CAN::Configure(bsp_canfd_port_t port, bsp_canfd_preset_t preset, bsp_
     return true;
 }
 
+/**
+ * @brief 启动指定端口的 CAN 通信。
+ * @return true 启动成功；false 端口未配置或句柄无效
+ */
 bool Class_CAN::Start(bsp_canfd_port_t port)
 {
     hal_fdcan_handle_t *handle = Get_Handle(port);
@@ -194,6 +229,9 @@ bool Class_CAN::Start(bsp_canfd_port_t port)
            (HAL_FDCAN_Start(handle) == HAL_OK);
 }
 
+/**
+ * @brief 停止指定端口；已处于空闲状态时视为成功。
+ */
 bool Class_CAN::Stop(bsp_canfd_port_t port)
 {
     hal_fdcan_handle_t *handle = Get_Handle(port);
@@ -209,6 +247,13 @@ bool Class_CAN::Stop(bsp_canfd_port_t port)
     return HAL_FDCAN_Stop(handle) == HAL_OK;
 }
 
+/**
+ * @brief 通过 FIFO 队列发送一帧消息。
+ * @param port 端口号
+ * @param message 待发送消息；标准 ID 需 ≤0x7FF，长度需符合当前预设
+ * @return true 芯片已接受发送请求；false 参数非法或发送失败
+ * @note 返回 true 不代表对端已收到。
+ */
 bool Class_CAN::Transmit(bsp_canfd_port_t port, const bsp_canfd_message_t *message)
 {
     hal_fdcan_handle_t *handle = Get_Handle(port);
@@ -217,7 +262,7 @@ bool Class_CAN::Transmit(bsp_canfd_port_t port, const bsp_canfd_message_t *messa
 
     if ((handle == NULL) || (message == NULL) || (message->identifier > 0x7FFU) ||
         !port_configured[(uint32_t)port] ||
-        ((configured_preset[(uint32_t)port] == BSP_CANFD_PRESET_CLASSIC_1M) &&
+        ((configured_preset[(uint32_t)port] == BSP_CANFD_PRESET_CLASSIC_1Mbps) &&
          (message->length > 8U)) ||
         !Length_To_DLC(message->length, &data_length))
     {
@@ -239,6 +284,7 @@ bool Class_CAN::Transmit(bsp_canfd_port_t port, const bsp_canfd_message_t *messa
     return HAL_FDCAN_ReqTransmitMsgFromFIFOQ(handle, &tx_header, message->data) == HAL_OK;
 }
 
+/* 每次取出一条已收到的消息；没有消息或参数无效时返回 false，主循环可稍后再读。 */
 bool Class_CAN::Receive(bsp_canfd_port_t port, bsp_canfd_message_t *message)
 {
     Struct_RX_Queue *queue;
@@ -259,6 +305,9 @@ bool Class_CAN::Receive(bsp_canfd_port_t port, bsp_canfd_message_t *message)
     return true;
 }
 
+/**
+ * @brief 查询接收队列中待读取的消息条数。
+ */
 uint32_t Class_CAN::Rx_Pending(bsp_canfd_port_t port)
 {
     Struct_RX_Queue *queue;
@@ -273,6 +322,11 @@ uint32_t Class_CAN::Rx_Pending(bsp_canfd_port_t port)
            RX_QUEUE_CAPACITY;
 }
 
+/**
+ * @brief 读取芯片错误计数与软件丢包计数。
+ * @param[out] counters 统计结果
+ * @return true 读取成功；false 句柄或参数无效
+ */
 bool Class_CAN::Get_Error_Counters(bsp_canfd_port_t port, bsp_canfd_error_counters_t *counters)
 {
     hal_fdcan_handle_t *handle = Get_Handle(port);
@@ -290,6 +344,9 @@ bool Class_CAN::Get_Error_Counters(bsp_canfd_port_t port, bsp_canfd_error_counte
     return true;
 }
 
+/**
+ * @brief HAL 接收中断回调：根据句柄判断端口并把 FIFO 消息搬入软件队列。
+ */
 void Class_CAN::Rx_FIFO0_Callback(hal_fdcan_handle_t *handle, uint32_t interrupts)
 {
     if ((interrupts & HAL_FDCAN_IT_RX_FIFO_0_NEW_MSG) == 0U)
@@ -307,6 +364,7 @@ void Class_CAN::Rx_FIFO0_Callback(hal_fdcan_handle_t *handle, uint32_t interrupt
     }
 }
 
+/** @brief HAL 库 C 语言回调入口，转发给全局驱动实例。 */
 extern "C" void HAL_FDCAN_RxFifo0Callback(hal_fdcan_handle_t *handle, uint32_t interrupts)
 {
     CAN.Rx_FIFO0_Callback(handle, interrupts);

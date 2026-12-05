@@ -1,4 +1,4 @@
-# Install script for directory: E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_dfp
+# Install script for directory: E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_dfp
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -34,12 +34,12 @@ endif()
 
 # Set path to fallback-tool for dependency-resolution.
 if(NOT DEFINED CMAKE_OBJDUMP)
-  set(CMAKE_OBJDUMP "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-objdump.exe")
+  set(CMAKE_OBJDUMP "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-objdump.exe")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_dfp/install_local_manifest.txt"
+  file(WRITE "E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_dfp/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

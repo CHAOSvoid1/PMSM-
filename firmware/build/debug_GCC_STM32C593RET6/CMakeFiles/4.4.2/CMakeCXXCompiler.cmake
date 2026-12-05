@@ -1,4 +1,4 @@
-set(CMAKE_CXX_COMPILER "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-g++.exe")
+set(CMAKE_CXX_COMPILER "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-g++.exe")
 set(CMAKE_CXX_COMPILER_ARG1 "")
 set(CMAKE_CXX_COMPILER_ID "GNU")
 set(CMAKE_CXX_COMPILER_VERSION "13.3.1")
@@ -26,11 +26,11 @@ set(CMAKE_CXX_COMPILER_ARCHITECTURE_ID "")
 
 
 
-set(CMAKE_AR "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ar.exe")
-set(CMAKE_CXX_COMPILER_AR "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe")
-set(CMAKE_RANLIB "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ranlib.exe")
-set(CMAKE_CXX_COMPILER_RANLIB "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe")
-set(CMAKE_LINKER "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ld.exe")
+set(CMAKE_AR "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ar.exe")
+set(CMAKE_CXX_COMPILER_AR "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe")
+set(CMAKE_RANLIB "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ranlib.exe")
+set(CMAKE_CXX_COMPILER_RANLIB "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe")
+set(CMAKE_LINKER "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ld.exe")
 set(CMAKE_LINKER_LINK "")
 set(CMAKE_LINKER_LLD "")
 set(CMAKE_CXX_COMPILER_LINKER "")

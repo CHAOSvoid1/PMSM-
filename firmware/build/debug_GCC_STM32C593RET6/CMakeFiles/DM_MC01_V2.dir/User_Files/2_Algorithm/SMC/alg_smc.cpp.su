@@ -1,5 +1,4 @@
-C:\CLionToolchains\DevEnv\GNU-tools-for-STM32\bin\../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/cmath:1122:3:constexpr bool std::isfinite(float)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:11:14:float clamp(float, float, float)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:16:7:float Class_SMC::Calculate(const Struct_Gains&, float&, float, float, float, float, float, float, float, bool)	104	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:40:7:float Class_SMC::Step(float&, float, float, float, float, float, float, float)	48	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:49:7:float Class_SMC::Step_Demo(float&, float, float, float, float, float, float, float)	48	static
+D:\ENG\stm32\STM32cube\cubeCLT\STM32CubeCLT_1.18.0\GNU-tools-for-STM32\bin\../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/cmath:1122:3:constexpr bool std::isfinite(float)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:28:7:float Class_SMC::Calculate(const Struct_Gains&, float&, float, float, float, float, float, float, float, bool)	104	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:58:7:float Class_SMC::Step(float&, float, float, float, float, float, float, float)	48	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/SMC/alg_smc.cpp:75:7:float Class_SMC::Step_Demo(float&, float, float, float, float, float, float, float)	48	static

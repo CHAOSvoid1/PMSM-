@@ -15,7 +15,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-addr2line.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-addr2line.exe"
 		},
 		{
 			"name" : "CMAKE_AR",
@@ -31,7 +31,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ar.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ar.exe"
 		},
 		{
 			"name" : "CMAKE_ASM_COMPILER_AR",
@@ -47,7 +47,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
 		},
 		{
 			"name" : "CMAKE_ASM_COMPILER_RANLIB",
@@ -63,7 +63,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
 		},
 		{
 			"name" : "CMAKE_ASM_COMPILER_WORKS",
@@ -195,7 +195,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "e:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6"
+			"value" : "e:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -295,7 +295,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
 		},
 		{
 			"name" : "CMAKE_CXX_COMPILER_RANLIB",
@@ -311,7 +311,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
 		},
 		{
 			"name" : "CMAKE_CXX_FLAGS",
@@ -423,7 +423,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ar.exe"
 		},
 		{
 			"name" : "CMAKE_C_COMPILER_RANLIB",
@@ -439,7 +439,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc-ranlib.exe"
 		},
 		{
 			"name" : "CMAKE_C_FLAGS",
@@ -563,7 +563,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "CMAKE_DLLTOOL-NOTFOUND"
+			"value" : "D:/ENG/C-CPP/CLion 2026.3/bin/mingw/bin/dlltool.exe"
 		},
 		{
 			"name" : "CMAKE_ERROR_DEPRECATED",
@@ -723,7 +723,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/CMakeFiles/pkgRedirects"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -783,7 +783,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -811,7 +811,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ld.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ld.exe"
 		},
 		{
 			"name" : "CMAKE_LIST_FILE_NAME",
@@ -830,12 +830,16 @@
 			"properties" : 
 			[
 				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
 					"name" : "HELPSTRING",
-					"value" : "make program"
+					"value" : "Program used to build from build.ninja files."
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "D:/ENG/C-CPP/CLion 2026.3/bin/ninja/win/x64/ninja.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/Ninja/bin/ninja.exe"
 		},
 		{
 			"name" : "CMAKE_MODULE_LINKER_FLAGS",
@@ -947,7 +951,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-nm.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-nm.exe"
 		},
 		{
 			"name" : "CMAKE_NUMBER_OF_MAKEFILES",
@@ -975,7 +979,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-objdump.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-objdump.exe"
 		},
 		{
 			"name" : "CMAKE_PLATFORM_INFO_INITIALIZED",
@@ -1063,7 +1067,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-ranlib.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-ranlib.exe"
 		},
 		{
 			"name" : "CMAKE_READELF",
@@ -1079,7 +1083,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-readelf.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-readelf.exe"
 		},
 		{
 			"name" : "CMAKE_ROOT",
@@ -1331,7 +1335,7 @@
 				}
 			],
 			"type" : "FILEPATH",
-			"value" : "C:/CLionToolchains/DevEnv/GNU-tools-for-STM32/bin/arm-none-eabi-strip.exe"
+			"value" : "D:/ENG/stm32/STM32cube/cubeCLT/STM32CubeCLT_1.18.0/GNU-tools-for-STM32/bin/arm-none-eabi-strip.exe"
 		},
 		{
 			"name" : "CMAKE_TAPI",
@@ -1387,7 +1391,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6"
 		},
 		{
 			"name" : "DM_MC01_V2_IS_TOP_LEVEL",
@@ -1411,7 +1415,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware"
 		},
 		{
 			"name" : "STMicroelectronics_CMSIS_6_3_0_BINARY_DIR",
@@ -1423,7 +1427,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/arch/cmsis"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/arch/cmsis"
 		},
 		{
 			"name" : "STMicroelectronics_CMSIS_6_3_0_IS_TOP_LEVEL",
@@ -1447,7 +1451,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/arch/cmsis"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/arch/cmsis"
 		},
 		{
 			"name" : "STMicroelectronics_stm32c5xx_dfp_2_1_0_BINARY_DIR",
@@ -1459,7 +1463,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_dfp"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_dfp"
 		},
 		{
 			"name" : "STMicroelectronics_stm32c5xx_dfp_2_1_0_IS_TOP_LEVEL",
@@ -1483,7 +1487,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/stm32c5xx_dfp"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/stm32c5xx_dfp"
 		},
 		{
 			"name" : "STMicroelectronics_stm32c5xx_hal_drivers_2_1_0_BINARY_DIR",
@@ -1495,7 +1499,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_drivers"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/stm32c5xx_drivers"
 		},
 		{
 			"name" : "STMicroelectronics_stm32c5xx_hal_drivers_2_1_0_IS_TOP_LEVEL",
@@ -1519,7 +1523,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/stm32c5xx_drivers"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/stm32c5xx_drivers"
 		},
 		{
 			"name" : "STMicroelectronics_syscalls_2_0_0_BINARY_DIR",
@@ -1531,7 +1535,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/utilities/syscalls"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/utilities/syscalls"
 		},
 		{
 			"name" : "STMicroelectronics_syscalls_2_0_0_IS_TOP_LEVEL",
@@ -1555,7 +1559,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/utilities/syscalls"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/utilities/syscalls"
 		},
 		{
 			"name" : "STMicroelectronics_usbx_2_1_0_BINARY_DIR",
@@ -1567,7 +1571,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/middleware/usbx"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/middleware/usbx"
 		},
 		{
 			"name" : "STMicroelectronics_usbx_2_1_0_IS_TOP_LEVEL",
@@ -1591,7 +1595,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/middleware/usbx"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/middleware/usbx"
 		},
 		{
 			"name" : "TOOLCHAIN_FILE",
@@ -1615,7 +1619,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/hal"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/generated/hal"
 		},
 		{
 			"name" : "generated_STMicroelectronics_stm32c5xx_hal_drivers_0_0_1_IS_TOP_LEVEL",
@@ -1639,7 +1643,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/generated/hal"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/generated/hal"
 		},
 		{
 			"name" : "generated_STMicroelectronics_syscalls_2_0_0_BINARY_DIR",
@@ -1651,7 +1655,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/utilities"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/generated/utilities"
 		},
 		{
 			"name" : "generated_STMicroelectronics_syscalls_2_0_0_IS_TOP_LEVEL",
@@ -1675,7 +1679,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/generated/utilities"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/generated/utilities"
 		},
 		{
 			"name" : "generated_STMicroelectronics_usbx_0_0_1_BINARY_DIR",
@@ -1687,7 +1691,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6/generated/middleware"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6/generated/middleware"
 		},
 		{
 			"name" : "generated_STMicroelectronics_usbx_0_0_1_IS_TOP_LEVEL",
@@ -1711,7 +1715,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/generated/middleware"
+			"value" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/generated/middleware"
 		}
 	],
 	"kind" : "cache",

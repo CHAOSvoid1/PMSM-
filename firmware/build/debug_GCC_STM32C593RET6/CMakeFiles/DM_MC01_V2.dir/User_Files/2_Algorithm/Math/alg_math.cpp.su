@@ -1,0 +1,7 @@
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:8:7:float alg_math::Clamp(float, float, float)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:14:7:float alg_math::Decode(uint32_t, float, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:20:10:uint16_t alg_math::Encode16(float, float)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:26:10:uint32_t alg_math::Encode(float, float, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:33:10:uint32_t alg_math::Encode_Positive(float, float, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:39:7:float alg_math::Wrap_Angle_Delta(float)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/2_Algorithm/Math/alg_math.cpp:44:7:float alg_math::Unit_Triangle(float)	16	static

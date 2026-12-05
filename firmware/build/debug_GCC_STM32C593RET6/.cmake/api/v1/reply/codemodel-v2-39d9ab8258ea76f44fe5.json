@@ -336,7 +336,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "DM_MC01_V2::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-DM_MC01_V2-debug_GCC_STM32C593RET6-9610c62610332172fdda.json",
+					"jsonFile" : "target-DM_MC01_V2-debug_GCC_STM32C593RET6-ee5802ee1f957797002e.json",
 					"name" : "DM_MC01_V2",
 					"projectIndex" : 0
 				}
@@ -346,8 +346,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6",
-		"source" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware"
+		"build" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6",
+		"source" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware"
 	},
 	"version" : 
 	{

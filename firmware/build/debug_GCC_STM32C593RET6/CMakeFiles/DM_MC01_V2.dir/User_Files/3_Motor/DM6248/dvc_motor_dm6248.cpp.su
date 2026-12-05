@@ -1,28 +1,23 @@
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.h:12:10:void Class_PID::Reset()	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.h:12:10:void Class_SMC::Reset()	16	static
-C:\CLionToolchains\DevEnv\GNU-tools-for-STM32\bin\../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/cmath:1122:3:constexpr bool std::isfinite(float)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:void HAL_DMA_LinearAddr_GetNodeInfo(uint32_t*, hal_q_addressing_mode_t*)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:void HAL_DMA_SetNodeAddress(uint32_t, uint32_t, uint32_t, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:uint32_t HAL_DMA_GetNodeAddress(uint32_t, uint32_t, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.h:14:14:Class_USART::Class_USART(hal_uart_handle_t*)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:29:7:static float Class_DM6248::Clamp(float, float, float)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:33:7:static float Class_DM6248::Decode(uint32_t, float, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:37:10:static uint16_t Class_DM6248::Encode16(float, float)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:41:10:static uint32_t Class_DM6248::Encode(float, float, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:47:10:static uint32_t Class_DM6248::Encode_Positive(float, float, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:53:6:static void Class_DM6248::Pack_Torque(float, float, uint8_t*)	40	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:72:6:static void Class_DM6248::Pack_MIT(float, float, float, float, float, uint8_t*)	56	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:90:6:bool Class_DM6248::Send_Frame(bsp_canfd_message_t*)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:96:6:bool Class_DM6248::Special(uint8_t)	96	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:103:6:bool Class_DM6248::Torque(float)	96	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:115:6:bool Class_DM6248::Velocity(float, float)	112	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:128:7:float Class_DM6248::Unwrap_Position(float)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:142:6:void Class_DM6248::Stop(uint32_t)	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:153:13:static const char* Class_DM6248::Parse_Number(const char*, float*)	32	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:168:6:void Class_DM6248::Start_Run(uint32_t, uint32_t)	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:220:6:void Class_DM6248::Command(uint32_t)	64	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:275:6:void Class_DM6248::Serial_Poll(uint32_t)	152	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:330:6:void Class_DM6248::Close_Loop(float)	32	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:352:6:void Class_DM6248::Bench_Step(uint32_t, float)	120	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:448:6:void Class_DM6248::Init()	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:457:6:void Class_DM6248::Process(uint32_t)	288	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.h:17:10:void Class_PID::Reset()	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.h:17:10:void Class_SMC::Reset()	16	static
+D:\ENG\stm32\STM32cube\cubeCLT\STM32CubeCLT_1.18.0\GNU-tools-for-STM32\bin\../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/cmath:1122:3:constexpr bool std::isfinite(float)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:void HAL_DMA_LinearAddr_GetNodeInfo(uint32_t*, hal_q_addressing_mode_t*)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:void HAL_DMA_SetNodeAddress(uint32_t, uint32_t, uint32_t, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:uint32_t HAL_DMA_GetNodeAddress(uint32_t, uint32_t, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.h:19:14:Class_USART::Class_USART(hal_uart_handle_t*)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:33:6:static void Class_DM6248::Pack_Torque(float, float, uint8_t*)	40	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:55:6:static void Class_DM6248::Pack_MIT(float, float, float, float, float, uint8_t*)	56	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:74:6:bool Class_DM6248::Send_Frame(bsp_canfd_message_t*)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:82:6:bool Class_DM6248::Special(uint8_t)	96	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:91:6:bool Class_DM6248::Torque(float)	96	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:107:6:bool Class_DM6248::Velocity(float, float)	112	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:123:7:float Class_DM6248::Unwrap_Position(float)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:138:6:void Class_DM6248::Stop(uint32_t)	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:155:13:static const char* Class_DM6248::Parse_Number(const char*, float*)	32	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:176:6:void Class_DM6248::Start_Run(uint32_t, uint32_t)	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:233:6:void Class_DM6248::Command(uint32_t)	64	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:292:6:void Class_DM6248::Serial_Poll(uint32_t)	152	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:351:6:void Class_DM6248::Close_Loop(float)	32	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:377:6:void Class_DM6248::Bench_Step(uint32_t, float)	112	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:476:6:void Class_DM6248::Init()	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp:491:6:void Class_DM6248::Process(uint32_t)	280	static

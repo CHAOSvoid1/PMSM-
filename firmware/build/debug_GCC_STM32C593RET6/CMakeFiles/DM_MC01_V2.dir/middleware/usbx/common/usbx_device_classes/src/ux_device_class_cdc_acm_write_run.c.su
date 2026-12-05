@@ -1,2 +1,2 @@
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/common/usbx_device_classes/src/ux_device_class_cdc_acm_write_run.c:78:6:_ux_device_class_cdc_acm_write_run	48	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/common/usbx_device_classes/src/ux_device_class_cdc_acm_write_run.c:361:6:_uxe_device_class_cdc_acm_write_run	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/middleware/usbx/common/usbx_device_classes/src/ux_device_class_cdc_acm_write_run.c:78:6:_ux_device_class_cdc_acm_write_run	48	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/middleware/usbx/common/usbx_device_classes/src/ux_device_class_cdc_acm_write_run.c:361:6:_uxe_device_class_cdc_acm_write_run	24	static

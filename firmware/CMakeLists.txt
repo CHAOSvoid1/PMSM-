@@ -10,7 +10,9 @@ include(cmake/target.cmake)
 include(cmake/${TOOLCHAIN_FILE})
 
 project(DM_MC01_V2)
-add_executable(DM_MC01_V2)
+add_executable(DM_MC01_V2
+        User_Files/2_Algorithm/Math/alg_math.cpp
+        User_Files/2_Algorithm/Math/alg_math.h)
 enable_language(C CXX ASM)
 include(cmake/files.cmake)
 include(cmake/flags.cmake)

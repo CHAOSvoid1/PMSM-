@@ -2,49 +2,51 @@
 	"globsDependent" : 
 	[
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.S",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.S",
 			"paths" : [],
 			"recurse" : true
 		},
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.c",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.c",
 			"paths" : [],
 			"recurse" : true
 		},
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.cpp",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.cpp",
 			"paths" : 
 			[
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/1_Dirver/CAN/drv_can.cpp",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.cpp",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.cpp",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.cpp",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/4_Task/tsk_config_and_callback.cpp"
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/1_Dirver/CAN/drv_can.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/Math/alg_math.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dvc_motor_dm6248.cpp",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/4_Task/tsk_config_and_callback.cpp"
 			],
 			"recurse" : true
 		},
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.h",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.h",
 			"paths" : 
 			[
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/1_Dirver/CAN/drv_can.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dm6248_config.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dvc_motor_dm6248.h",
-				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/4_Task/tsk_config_and_callback.h"
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/1_Dirver/CAN/drv_can.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/1_Dirver/USART/drv_usart.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/Math/alg_math.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/PID/alg_pid.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/2_Algorithm/SMC/alg_smc.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dm6248_config.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/3_Motor/DM6248/dvc_motor_dm6248.h",
+				"E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/4_Task/tsk_config_and_callback.h"
 			],
 			"recurse" : true
 		},
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.hpp",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.hpp",
 			"paths" : [],
 			"recurse" : true
 		},
 		{
-			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/cmake/user/../../User_Files/*.s",
+			"expression" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/cmake/user/../../User_Files/*.s",
 			"paths" : [],
 			"recurse" : true
 		}
@@ -255,8 +257,8 @@
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware/build/debug_GCC_STM32C593RET6",
-		"source" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u4f3a\u670d_\u5b8c\u6210\u7248/firmware"
+		"build" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware/build/debug_GCC_STM32C593RET6",
+		"source" : "E:/\u6e58\u5927/\u7535\u673a\u5b66/PMSM\u590d\u5408\u6ed1\u6a21\u9ad8\u52a8\u6001\u4f4d\u7f6e\u63a7\u5236/firmware"
 	},
 	"version" : 
 	{

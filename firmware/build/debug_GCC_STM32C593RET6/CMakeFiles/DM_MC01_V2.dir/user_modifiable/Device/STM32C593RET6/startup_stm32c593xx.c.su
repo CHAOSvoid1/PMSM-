@@ -1,4 +1,4 @@
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:288:25:Reset_Handler	40	static,ignoring_inline_asm
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:309:13:HardFault_Handler	4	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:320:6:Default_IRQHandler	8	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:331:13:Default_IRQHandler_Hook	4	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:288:25:Reset_Handler	40	static,ignoring_inline_asm
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:309:13:HardFault_Handler	4	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:320:6:Default_IRQHandler	8	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/user_modifiable/Device/STM32C593RET6/startup_stm32c593xx.c:331:13:Default_IRQHandler_Hook	4	static

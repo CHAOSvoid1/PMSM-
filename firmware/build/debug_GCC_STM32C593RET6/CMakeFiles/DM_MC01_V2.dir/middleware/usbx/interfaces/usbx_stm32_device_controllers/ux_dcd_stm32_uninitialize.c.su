@@ -1,4 +1,4 @@
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:HAL_DMA_LinearAddr_GetNodeInfo	16	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:HAL_DMA_SetNodeAddress	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:HAL_DMA_GetNodeAddress	24	static
-E:/湘大/电机学/PMSM复合滑模高动态位置伺服_完成版/firmware/middleware/usbx/interfaces/usbx_stm32_device_controllers/ux_dcd_stm32_uninitialize.c:77:6:_ux_dcd_stm32_uninitialize	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1014:22:HAL_DMA_LinearAddr_GetNodeInfo	16	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1028:22:HAL_DMA_SetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/stm32c5xx_drivers/hal/stm32c5xx_hal_dma.h:1044:26:HAL_DMA_GetNodeAddress	24	static
+E:/湘大/电机学/PMSM复合滑模高动态位置控制/firmware/middleware/usbx/interfaces/usbx_stm32_device_controllers/ux_dcd_stm32_uninitialize.c:77:6:_ux_dcd_stm32_uninitialize	24	static
