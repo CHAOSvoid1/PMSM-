@@ -1,0 +1,14 @@
+Acquiring PID on COM7.
+{错误使用 assert
+No stationary disabled-state CAN feedback before PID.
+
+出错 run_dm6248>capture (第 214 行)
+assert(ready,'No stationary disabled-state CAN feedback before %s.',tag);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_dm6248>captureDemo (第 274 行)
+capture(serial,1,outDir,duration);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_dm6248 (第 16 行)
+    captureDemo(workerPort,workerDir,duration);
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
